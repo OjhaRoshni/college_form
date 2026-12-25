@@ -9,4 +9,6 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react(), tailwindcss(),],
+  base:"/college_form",
+
 })
